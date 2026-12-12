@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>旅行予約管理</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #f4f6f9; }
+    iframe { width: 100%; height: 100%; height: 100dvh; border: 0; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="app" allow="clipboard-write" allowfullscreen></iframe>
+  <script>
+    const GAS_URL = "https://script.google.com/macros/s/ここに自分のURL/exec";
+    document.getElementById("app").src = GAS_URL.split("?")[0] + window.location.search;
+  </script>
+</body>
+</html>
